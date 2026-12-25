@@ -1,0 +1,342 @@
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background-color: #282c34;
+  color: WHITE;
+}
+
+.App-logo {
+  height: 20vmin;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  height: 8.89vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  position: relative;
+}
+
+.App-body {
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  position: relative;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/* Navigation */
+
+.Dropdown-menu {
+  background-color: #4E5767 !important;
+  border-color: transparent !important;
+  border: 1px solid transparent;
+  border-radius: 2.22vmin;
+  position: fixed;
+  top: 10vh;
+  left: 1.39vw;
+}
+
+.Button-signin {
+  background-color: #4E5767;
+  color: WHITE;
+  border: transparent;
+  border-radius: 2.22vmin;
+  font-size: calc(8px + 1vmin);
+  width: 5.56vw;
+  height: 4.44vh;
+  position: fixed;
+  top: 2.22vh;
+  right: 2.43vw;
+}
+
+.Button-homepageLogo {
+  background-color: transparent;
+  border-color: transparent;
+  position: fixed;
+  height: 2.78vh;
+  width: auto;
+  top: 2.22vh;
+  left: 1.39vw;
+}
+
+.logo-homepage {
+  width: 3.47vw;
+  height: auto;
+  position: fixed;
+  top: 2.22vh;
+  left: 2.43vw;
+}
+
+/* Search Bar */
+
+.searchBar {
+  font-size: calc(8px + 1vmin);
+  padding: 0 1.04vw;
+  position: fixed;
+  top: 2.22vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50.69vw;
+  height: 4.44vh;
+  background-color: #4E5767;
+  color: WHITE;
+  border: transparent;
+  border-radius: 2.22vmin;
+  box-sizing: border-box;
+  z-index: 1001;
+}
+
+.searchBar::placeholder {
+  color: #BFC5CF;
+}
+
+.searchResults {
+  position: fixed;
+  top: 7.22vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50.69vw;
+  background-color: #4E5767;
+  border-radius: 1.67vmin;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.searchResultPlayer {
+  padding: 1.33vh 1.04vw;
+  color: white;
+  cursor: pointer;
+  font-size: calc(8px + 1vmin);
+}
+
+.searchResultPlayer:hover {
+  background-color: #5B6578;
+}
+
+/* Team Leaderboard */
+
+.body-sportLeaderboard {
+  font-size: calc(8px + 1vmin);
+  position: fixed;
+  top: 8.89vh;
+  left: 10.42vw;
+  width: 24.31vw;
+  height: 80vh;
+  background-color: #4E5767;
+  border-radius: 2.22vmin;
+  padding: 1.67vmin;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.body-leaderboardTeam {
+  display: flex;
+  align-items: center;
+  background-color: #5B6578;
+  border-radius: 1.33vmin;
+  padding: 1.33vmin;
+  margin-bottom: 1.11vmin;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.body-leaderboardTeam:hover {
+  background-color: #697488;
+}
+
+.body-leaderboardRank {
+  width: 2.78vw;
+  font-weight: bold;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.body-leaderboardName {
+  flex: 1;
+  font-weight: bold;
+  margin-left: 0.69vw;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.body-leaderboardRecord {
+  width: 4.17vw;
+  text-align: right;
+  color: #D8D8D8;
+  flex-shrink: 0;
+}
+
+.body-conference h3 {
+  color: white;
+  text-align: center;
+  margin: 1.67vh 0;
+  font-size: calc(10px + 1vmin);
+}
+
+.body-sportLeaderboardButton {
+  font-size: calc(9px + 1vmin);
+  background-color: #4E5767;
+  border-radius: 2.22vmin;
+  border: 1px solid #6a7487;
+  text-align: center;
+  color: WHITE;
+}
+
+/* Points Leaderboard */
+
+.body-PointsLeaderboard {
+  font-size: calc(8px + 1vmin);
+  background-color: #4E5767;
+  border: transparent;
+  border-radius: 2.22vmin;
+  top: 27.78vh;
+  left: 36.11vw;
+  position: fixed;
+  width: 28.82vw;
+  height: 29.44vh;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+/* Rebounds Leaderboard */
+
+.body-ReboundsLeaderboard {
+  font-size: calc(8px + 1vmin);
+  background-color: #4E5767;
+  border: transparent;
+  border-radius: 2.22vmin;
+  top: 27.78vh;
+  left: 66.32vw;
+  position: fixed;
+  width: 28.82vw;
+  height: 29.44vh;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+/* Assists Leaderboard */
+
+.body-AssistsLeaderboard {
+  font-size: calc(8px + 1vmin);
+  background-color: #4E5767;
+  border: transparent;
+  border-radius: 2.22vmin;
+  top: 59.44vh;
+  left: 36.11vw;
+  position: fixed;
+  width: 28.82vw;
+  height: 29.44vh;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+/* Head to Head */
+
+.body-HeadtoHead {
+  font-size: calc(8px + 1vmin);
+  background-color: #4E5767;
+  border: transparent;
+  border-radius: 2.22vmin;
+  top: 59.44vh;
+  left: 66.32vw;
+  position: fixed;
+  width: 28.82vw;
+  height: 29.44vh;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+/* Upcoming Games */
+
+.body-games {
+  font-size: calc(8px + 1vmin);
+  top: 8.89vh;
+  left: 36.11vw;
+  position: fixed;
+  width: 59.03vw;
+  height: 16.67vh;
+  background-color: #4E5767;
+  border-radius: 2.22vmin;
+  padding: 1.67vmin;
+  display: flex;
+  gap: 1.04vw;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.body-gamesButton {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  top: 16.67vh;
+  height: 4.44vh;
+  padding: 0 1.04vw;
+  font-size: calc(8px + 1vmin);
+  background-color: #4E5767;
+  border-radius: 2.22vmin;
+  border: 1px solid #6a7487;
+  text-align: center;
+  color: WHITE;
+}
+
+.body-gamesTeam {
+  flex: 0 0 15.28vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #5B6578;
+  border-radius: 1.67vmin;
+  color: white;
+  padding: 1.67vmin;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
+  white-space: normal;
+}
+
+.body-gamesTeam:hover {
+  background-color: #697488;
+}
+
+.body-gamesMatchup {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.11vmin;
+}
+
+.body-gamesTime {
+  color: #D8D8D8;
+  font-size: 0.9em;
+  text-align: center;
+}
+
+/* Animations */
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
